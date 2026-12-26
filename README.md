@@ -1,47 +1,39 @@
 # Bibhanshu Raj
 
-AI Engineer focused on production voice agents and LLM systems.  
-CS @ BITS Pilani (2027)
+**AI engineer** · Computer Science at BITS Pilani, 2027
 
----
+I build real-time voice agents. My work spans low-latency speech recognition and synthesis, LLM orchestration, and evaluation in production.
 
-## Work
+[Portfolio](https://raj-gg.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/bibhanshu-raj-64b547283) &nbsp; · &nbsp; [Twitter](https://twitter.com/bibhanshuraj19)
 
-Building real-time voice agent infrastructure — low-latency STT/TTS pipelines, LLM orchestration, and evaluation frameworks that hold up in production.
+<img src="./voice.svg" width="100%" alt="" />
 
-Current focus areas:
-- Production voice agents (Deepgram · GPT-4o · FastAPI · WebSockets)
-- LLM evaluation pipelines (LangChain · NeMo Guardrails · RAGAS)
-- Multilingual speech systems for Indian regional languages (Sarvam AI)
-- Google Calendar and tool-use integration in agentic systems
+## Selected work
 
----
+**[VoiceAgent](https://github.com/bibhanshuraj19/VoiceAgent)**<br>
+A caller can book a session in Google Calendar by speaking. Deepgram handles speech in both directions, and GPT-4o generates the replies.
 
-## Stack
+**[MachineLearning](https://github.com/bibhanshuraj19/MachineLearning)**<br>
+Machine learning experiments and model implementations.
 
-```
-Python · FastAPI · WebSockets · Deepgram · GPT-4o · LangChain
-NeMo Guardrails · RAGAS · Sarvam AI · PostgreSQL · Docker
-```
+**[Raj.gg](https://github.com/bibhanshuraj19/Raj.gg)**<br>
+My TypeScript portfolio with interactive project demos and an assistant that answers questions about my work.
 
----
+## Current focus
 
-## Projects
+- **Speech** · Multilingual voice systems for Indian regional languages with Sarvam AI.
+- **Evaluation** · Testing LLM responses with LangChain, NeMo Guardrails and RAGAS.
+- **Infrastructure** · Connecting agents to tools over real-time Python backends with FastAPI, WebSockets, PostgreSQL and Docker.
 
-| Project | Description |
-|---------|-------------|
-| [VoiceAgent](https://github.com/bibhanshuraj19/VoiceAgent) | Real-time voice agent — Deepgram STT/TTS, GPT-4o, Google Calendar integration |
-| [MachineLearning](https://github.com/bibhanshuraj19/MachineLearning) | ML experiments and implementations |
-| [Raj.gg](https://github.com/bibhanshuraj19/Raj.gg) | Personal portfolio (TypeScript) |
+<details>
+<summary>GitHub activity</summary>
 
----
+[Browse recent work](https://github.com/bibhanshuraj19?tab=repositories&sort=updated)
 
-## Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bibhanshuraj19&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;theme=github_dark&amp;hide=stars" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bibhanshuraj19&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;theme=default&amp;hide=stars" alt="Bibhanshu Raj’s GitHub statistics" />
+</picture>
+</details>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bibhanshuraj19&show_icons=true&hide_border=true&count_private=true&theme=default&hide=stars)
-
----
-
-**[raj-gg.vercel.app](https://raj-gg.vercel.app) · [LinkedIn](https://linkedin.com/in/bibhanshu-raj-64b547283) · [Twitter](https://twitter.com/bibhanshuraj19)**
-
-> *optimize your code, not your ego*
+*optimize your code, not your ego*
