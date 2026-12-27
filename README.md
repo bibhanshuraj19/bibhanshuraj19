@@ -1,39 +1,50 @@
 # Bibhanshu Raj
 
-**AI engineer** · Computer Science at BITS Pilani, 2027
+**Computer Science at BITS Pilani, 2027 · Building real-time voice agents and LLM systems**
 
-I build real-time voice agents. My work spans low-latency speech recognition and synthesis, LLM orchestration, and evaluation in production.
+I build streaming, tool-using AI systems — with a focus on the parts that decide whether they work outside a demo: turn-taking, interruption, latency, failure recovery and evaluation.
 
-[Portfolio](https://raj-gg.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/bibhanshu-raj-64b547283) &nbsp; · &nbsp; [Twitter](https://twitter.com/bibhanshuraj19)
+[Portfolio](https://raj-gg.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bibhanshu-raj-64b547283/) · [Twitter](https://twitter.com/bibhanshuraj19)
 
-<img src="./voice.svg" width="100%" alt="" />
+<img src="voice.svg" alt="Voice waveform">
 
 ## Selected work
 
-**[VoiceAgent](https://github.com/bibhanshuraj19/VoiceAgent)**<br>
-A caller can book a session in Google Calendar by speaking. Deepgram handles speech in both directions, and GPT-4o generates the replies.
+### [VoiceAgent](https://github.com/bibhanshuraj19/VoiceAgent)
 
-**[MachineLearning](https://github.com/bibhanshuraj19/MachineLearning)**<br>
-Machine learning experiments and model implementations.
+A real-time Hindi/English voice assistant that orchestrates three providers: **Deepgram** for streaming speech recognition, **Llama 3.3 70B on Nebius** for reasoning and tool use, and **ElevenLabs** for streaming speech synthesis.
 
-**[Raj.gg](https://github.com/bibhanshuraj19/Raj.gg)**<br>
-My TypeScript portfolio with interactive project demos and an assistant that answers questions about my work.
+It supports barge-in interruption, sentence-by-sentence spoken replies, Hindi written in Latin script, and booking, moving or cancelling Google Calendar events by voice — with confirmations generated from the actual Calendar API result rather than the model's claim.
+
+### [Speculative Sampling Replication](https://github.com/bibhanshuraj19/Research-Paper-2302.01318v1-)
+
+A local replication of Chen et al.'s _Accelerating Large Language Model Decoding with Speculative Sampling_ (arXiv:2302.01318).
+
+Implements autoregressive decoding, speculative sampling and the modified rejection step, with unit tests and a total-variation-distance check verifying that the speculative output preserves the target model's distribution.
+
+### [Raj.gg](https://github.com/bibhanshuraj19/Raj.gg)
+
+My TypeScript and Next.js portfolio, with interactive project demos and a custom WebGL 2 renderer for its 3D scenes.
 
 ## Current focus
 
-- **Speech** · Multilingual voice systems for Indian regional languages with Sarvam AI.
-- **Evaluation** · Testing LLM responses with LangChain, NeMo Guardrails and RAGAS.
-- **Infrastructure** · Connecting agents to tools over real-time Python backends with FastAPI, WebSockets, PostgreSQL and Docker.
+- **Multilingual voice** — Hindi/English conversation, including code-switching and Roman Hindi.
+- **Voice-agent reliability** — interruption handling, streaming boundaries, retries and honest failure reporting.
+- **LLM inference** — decoding algorithms, draft/target-model trade-offs and distribution-preserving acceleration.
+- **Evaluation** — measuring latency, task completion and output correctness instead of relying on demo impressions.
 
-<details>
-<summary>GitHub activity</summary>
+## Tools I work with
 
-[Browse recent work](https://github.com/bibhanshuraj19?tab=repositories&sort=updated)
+Python · TypeScript · FastAPI · Next.js · Deepgram · ElevenLabs · Hugging Face · LangChain · FAISS
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bibhanshuraj19&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;theme=github_dark&amp;hide=stars" />
-  <img src="https://github-readme-stats.vercel.app/api?username=bibhanshuraj19&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;theme=default&amp;hide=stars" alt="Bibhanshu Raj’s GitHub statistics" />
-</picture>
-</details>
+<!--
+Before adding tools or employers here, link the evidence.
+For example, if the Sarvam AI, NeMo Guardrails/RAGAS, PostgreSQL or Docker
+work is from an internship or private project, say where and what you built:
+"At <organisation>, I built <system> using <tools>, which <measurable result>."
+A bare list of technologies reads as a claim; a linked result reads as proof.
+-->
 
-*optimize your code, not your ego*
+---
+
+_optimize your code, not your ego_
